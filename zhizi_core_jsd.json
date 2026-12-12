@@ -1,11 +1,11 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0",
+  "spider": "https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@main/jar/spider.bin;md5;8ff7932639139ed592c55aacec6b5bc0",
   "lives": [
     {
-      "name": "精选直播",
+      "name": "央视·卫视·地方",
       "type": 0,
       "boot": false,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.txt",
+      "url": "https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@main/live.txt",
       "playerType": 2,
       "ua": "okhttp/3.8.1",
       "timeout": 20,
@@ -13,10 +13,10 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png"
     },
     {
-      "name": "精选直播(m3u)",
+      "name": "备用线路(ghfast)",
       "type": 0,
       "boot": false,
-      "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.m3u",
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.txt",
       "playerType": 2,
       "ua": "okhttp/3.8.1",
       "timeout": 20,
