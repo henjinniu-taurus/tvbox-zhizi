@@ -4,7 +4,7 @@
   {
    "name": "央视·卫视·地方",
    "type": 0,
-   "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.m3u",
+   "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.txt",
    "playerType": 2,
    "ua": "okhttp/3.8.1",
    "timeout": 20,
@@ -12,7 +12,17 @@
    "logo": "https://logo.wyfc.qzz.io/{name}.png"
   },
   {
-   "name": "备用源(raw)",
+   "name": "备用线路(raw)",
+   "type": 0,
+   "url": "https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.txt",
+   "playerType": 2,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "备用线路(m3u)",
    "type": 0,
    "url": "https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.m3u",
    "playerType": 2,
