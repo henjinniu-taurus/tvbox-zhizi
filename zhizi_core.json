@@ -2,7 +2,7 @@
   "spider": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/jar/spider.jar;md5;8ff7932639139ed592c55aacec6b5bc0",
   "lives": [
     {
-      "name": "央视·卫视·地方",
+      "name": "央视·卫视·地方(主)",
       "type": 0,
       "boot": false,
       "url": "https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live.txt?v=20261212",
@@ -16,7 +16,7 @@
       "name": "备用线路(jsdelivr)",
       "type": 0,
       "boot": false,
-      "url": "https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@main/live.txt?v=20261212",
+      "url": "https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.2/live.txt?v=20261212",
       "playerType": 2,
       "ua": "okhttp/3.8.1",
       "timeout": 20,
