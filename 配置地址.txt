@@ -1,19 +1,31 @@
-# 智子TV 地址清单（v1.6）
+# 智子TV 配置地址（复制粘贴）　v1.6 净化版 / 2026-12-13
 
-[点播-主]
+【点播配置地址】（83 个站源：13 个中文直连 + 70 个 jar/js）
 https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core_v14.json?v=20261214
 
-[点播-备用]
-https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/zhizi_core.json?v=20261214
-
-[直播-主]
+【直播配置地址】（119 个频道 / 349 条线路）
 https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live_v13.txt?v=20261213
 
-[直播-备用]
-https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/live.txt?v=20261214
+【备用一：jsdelivr（tag 永久快照，主地址打不开时用）】
+点播 https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/zhizi_core.json?v=20261214
+直播 https://cdn.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/live.txt?v=20261213
 
-[直播-备用2]
-https://fastly.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/live.txt?v=20261214
+【备用二：fastly.jsdelivr】
+点播 https://fastly.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/zhizi_core.json?v=20261214
+直播 https://fastly.jsdelivr.net/gh/henjinniu-taurus/tvbox-zhizi@v1.6/live.txt?v=20261213
 
-[spider.jar]
-https://ghfast.top/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/jar/spider.jar
+【备用三：gh-proxy.com】
+点播 https://gh-proxy.com/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core_v14.json
+直播 https://gh-proxy.com/https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/live_v13.txt
+
+【操作路径】
+客户端 设置 -> 配置地址 -> 点播框/直播框 分别粘贴上面的地址 -> 确定 -> 回首页
+直播：首页点「直播」；上下键换台；菜单键(MENU) -> 线路选择 -> 央视频道/卫视频道/地方频道
+搜索：首页点「搜索」-> 输片名 -> 搜索（默认聚合 81 个源）
+
+【注意】
+- 仓库里的 zhizi_core.json / live.txt 与上面主地址是同一份内容。
+- 客户端必须填 http(s) 网址，不能填本地文件路径。
+- ghfast.top 按路径缓存：同名文件更新后可能还返回旧内容，换新文件名或换 tag 即可。
+- cdn.jsdelivr.net 拦 .jar 请求，配置里的 spider 走 ghfast，不要改。
+- v1.6 已删除 11 个成人/色情站源并屏蔽保留站的成人分类，首页站源排序改为中文优先。
